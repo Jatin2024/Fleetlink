@@ -1,0 +1,8 @@
+# Backend
+fleetlink-backend/node_modules/
+fleetlink-backend/.env
+
+# Frontend
+fleetlink-frontend/node_modules/
+fleetlink-frontend/.env
+fleetlink-frontend/build/

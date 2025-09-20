@@ -1,0 +1,13 @@
+const mongoose = require("mongoose");
+
+const vehicleSchema = new mongoose.Schema(
+  {
+    name: { type: String, required: true },
+    capacityKg: { type: Number, required: true },
+    tyres: { type: Number, required: true },
+  },
+  { timestamps: true }
+);
+
+module.exports =
+  mongoose.models.Vehicle || mongoose.model("Vehicle", vehicleSchema);
